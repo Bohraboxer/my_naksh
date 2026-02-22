@@ -1,0 +1,21 @@
+# Environment and apikeys
+.env
+
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+
+# ChromaDB 
+chroma_db/
+
+# IDE and OS
+.idea/
+.vscode/
+
+# Logs and local run
+*.log
+.cache/
+
+
